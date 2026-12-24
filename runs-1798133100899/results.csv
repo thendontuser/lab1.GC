@@ -1,0 +1,6 @@
+mode;gc;mb;rep;status;ms;young;full;pauses;sum_ms;max_ms
+base;G1;256;1;OK;1765.566;35;0;59;542.050;33.623
+small;G1;256;1;ERROR;;;;;;
+reuse;G1;256;1;ERROR;;;;;;
+arrays;G1;256;1;ERROR;;;;;;
+stream;G1;256;1;ERROR;;;;;;

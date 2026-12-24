@@ -1,0 +1,4 @@
+[0.007s][info][gc] Using G1
+Exception in thread "main" java.lang.IllegalArgumentException: reuse
+	at ru.thendont.SensorApp.run(SensorApp.java:50)
+	at ru.thendont.SensorApp.main(SensorApp.java:59)

@@ -1,0 +1,3 @@
+[0.020s][info][gc] Using G1
+Error: Could not find or load main class SensorApp
+Caused by: java.lang.ClassNotFoundException: SensorApp
